@@ -90,7 +90,7 @@ int cFQ::readRecord(RECORD *pRecord)
 	if(tag == '>') {
 		pRecord->qual.n = 0;
 		// read fasta instead
-		char c = fgetc(in);
+		int c = fgetc(in);
 		pRecord->seq.n = 0;
 		pRecord->com.n = 0;
 		while (c != '>' && c != EOF) {
