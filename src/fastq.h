@@ -88,7 +88,7 @@ private:
 //	int size;
 
 public:
-	char tag;
+	int tag;
 
 	RECORD rec;
 //	RECORD *pBuffer;
